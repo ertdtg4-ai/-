@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jana</title>
+
+<style>
+body {
+    margin: 0;
+    background: black;
+    overflow: hidden;
+    font-family: Arial;
+}
+
+/* خلفية متحركة */
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #0a0aff, black);
+    animation: bgMove 12s infinite linear;
+    z-index: -1;
+}
+
+@keyframes bgMove {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(-30%, -30%); }
+    100% { transform: translate(0,0); }
+}
+
+/* الاسم */
+.name {
+    position: absolute;
+    font-size: 40px;
+    color: #00aaff;
+    font-weight: bold;
+    text-shadow: 0 0 20px #00aaff;
+}
+
+/* حركات */
+.fly1 { animation: fly1 8s linear infinite; }
+.fly2 { animation: fly2 10s linear infinite; }
+.fly3 { animation: fly3 12s linear infinite; }
+.fly4 { animation: fly4 14s linear infinite; }
+
+@keyframes fly1 {
+    0% { top: 10%; left: 10%; }
+    50% { top: 80%; left: 80%; }
+    100% { top: 10%; left: 10%; }
+}
+
+@keyframes fly2 {
+    0% { top: 80%; left: 20%; }
+    50% { top: 10%; left: 70%; }
+    100% { top: 80%; left: 20%; }
+}
+
+@keyframes fly3 {
+    0% { top: 50%; left: 0%; }
+    50% { top: 0%; left: 100%; }
+    100% { top: 50%; left: 0%; }
+}
+
+@keyframes fly4 {
+    0% { top: 0%; left: 50%; }
+    50% { top: 100%; left: 20%; }
+    100% { top: 0%; left: 50%; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="name fly1">جنى مسعد البربير</div>
+<div class="name fly2">جنى مسعد البربير</div>
+<div class="name fly3">جنى مسعد البربير</div>
+<div class="name fly4">جنى مسعد البربير</div>
+
+</body>
+</html>
